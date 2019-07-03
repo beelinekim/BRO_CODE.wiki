@@ -4,3 +4,6 @@ Welcome to the BRO_CODE wiki!
 -----------------------------
 1. wow
 2. awesome
+
+* hwans
+* beelinekim
